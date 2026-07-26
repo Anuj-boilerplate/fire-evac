@@ -1,0 +1,8 @@
+[
+  {"t": 0,  "node_id": "N02", "scenario": "slow_smolder"},
+  {"t": 8,  "node_id": "N22", "scenario": "slow_smolder"},
+  {"t": 15, "node_id": "N12", "scenario": "flashover"},
+  {"t": 30, "node_id": "N12", "scenario": "clear"},
+  {"t": 32, "node_id": "N02", "scenario": "clear"},
+  {"t": 34, "node_id": "N22", "scenario": "clear"}
+]
